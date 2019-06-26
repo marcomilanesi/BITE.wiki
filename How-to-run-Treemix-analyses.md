@@ -1,7 +1,6 @@
-# BITE: BioInformatics Tools for Everyone
-## How to run Treemix analyses
+# How to run Treemix analyses
 
-### Run Treemix software
+## Run Treemix software
 BITE provides BASH script to run Treemix in the standard way and bootstrap mode. 
 The script could be saved in the working directory run on R the BITE functio `treemix.script`.
 
@@ -11,7 +10,7 @@ sh Treemix.sh arg1 arg2 ...
 ```
 
 
-#### Treemix.sh
+### Treemix.sh
 This BASH script run Treemix in the standard way (i.e. one per migration tested). 
 
 The 10 script arguments (in order) are:
@@ -32,7 +31,7 @@ About the options, please refer to Treemix manual and the related publication. T
 **Only PLINK v1.9 is allowed. **
 
 
-#### Treemix_bootstrap.sh
+### Treemix_bootstrap.sh
 This BASH script run Treemix in "bootstrap" mode: only one migration however tested more than once. 
 
 The 8 script arguments (in order) are:
@@ -51,21 +50,21 @@ To create this file you can run `Treemix.sh` or directly `plink2treemix.py` scri
 **Phylip consense program need to be installed before.**
 
 
-### How to plot Treemix results
+## How to plot Treemix results
 
-##### Treemix
+#### Treemix
 Please see the help page from `plot_tree` BITE function^ for more details. 
 
-##### Treemix - Residual
+#### Treemix - Residual
 Please see the help page from `plot_resid` BITE function^ for more details. 
 
-##### Treemix - Fit
+#### Treemix - Fit
 Please see the help page from `treemix.fit` BITE function for more details. 
 
-##### Treemix - Drift
+#### Treemix - Drift
 Please see the help page from `treemix.drift` BITE function for more details. 
 
-##### Treemix bootstrap
+#### Treemix bootstrap
 Please see the help page from `treemix.bootstrap` BITE function for more details. 
 
 
