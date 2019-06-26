@@ -46,7 +46,7 @@ The 8 script arguments (in order) are:
 - _outname_: Output name
 
 **In this case the input file is the Treemix input file format and not PLINK binary file.** 
-To create this file you can run `Treemix.sh` or directly `plink2treemix.py` script from Treemix installation. For more information please visit [Treemix blog](https://bitbucket.org/nygcresearch/treemix/wiki/Home). The 03/12/2012 post explain how to use this script and the requires steps before using it. 
+To create this file you can run `Treemix.sh` or directly `plink2treemix.py` script from Treemix installation. For more information please visit [Treemix blog](https://bitbucket.org/nygcresearch/treemix/wiki/Home). The 3/12/12 post explain how to use this script and the requires steps before using it. 
 **Phylip consense program need to be installed before.**
 
 
