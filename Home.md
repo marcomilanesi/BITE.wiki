@@ -1,4 +1,4 @@
-## BITE: BioInformatics Tools for Everyone
+# BITE: BioInformatics Tools for Everyone
 
 Welcome to the BITE wiki!
 
