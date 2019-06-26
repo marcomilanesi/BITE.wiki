@@ -2,7 +2,7 @@
 
 ## Run Treemix software
 BITE provides BASH script to run Treemix in the standard way and bootstrap mode. 
-The script could be saved in the working directory run on R the BITE functio `treemix.script`.
+The script could be saved in the working directory run on R the BITE function `treemix.script`.
 
 Here some information about `Treemix.sh` and `Treemix_bootstrap.sh` BASH script. The way to run them in the terminal is, for example: 
 ```
