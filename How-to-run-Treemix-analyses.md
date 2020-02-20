@@ -6,7 +6,7 @@ The script could be saved in the working directory run on R the BITE function `t
 
 Here some information about `Treemix.sh` and `Treemix_bootstrap.sh` BASH script. The way to run them in the terminal is, for example: 
 ```
-sh Treemix.sh arg1 arg2 ...
+bash Treemix.sh arg1 arg2 ...
 ```
 
 
